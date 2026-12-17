@@ -231,6 +231,9 @@
                 },
                 "purchase_currency": {
                     "$ref": "field_types.schema.json#/definitions/string"
+                },
+                "consumed_weight_dirty": {
+                    "$ref": "field_types.schema.json#/definitions/bool"
                 }
             },
             "unevaluatedProperties": false

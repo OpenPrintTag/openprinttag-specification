@@ -2,6 +2,9 @@
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "description": "JSON representations of the OpenPrintTag field types",
     "definitions": {
+        "bool": {
+            "type": "boolean"
+        },
         "int": {
             "type": "integer"
         },
