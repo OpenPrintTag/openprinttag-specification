@@ -66,3 +66,13 @@
     - Currency of `purchase_price`.
     - Alphabetic code according to [ISO 4271](https://en.wikipedia.org/wiki/ISO_4217).
     - Not filled by the manufacturer, for customer private tracking only.
+
+- key: 8
+  name: consumed_weight_dirty
+  type: bool
+  description:
+    - "`true` indicates that the material is (or was) being consumed by a device that has not written the final `consumed_weight` back to the tag yet."
+    - "Set to `true` by the device when it starts consuming the material (for example when an FFF printer loads the filament) and cannot guarantee that it will be able to write the updated `consumed_weight` once it stops."
+    - "Cleared when the up-to-date `consumed_weight` is written to the tag (for example after the filament is unloaded). Clearing is done by removing the field; `false` has the same meaning as the field not being present."
+    - "If the field is `true`, `consumed_weight` is likely out of date, and devices SHOULD warn the user that the remaining amount of material might not be accurate."
+    - "**The field not being present (or `false`) does NOT guarantee that `consumed_weight` is accurate.** Not all devices set this field, and the material might have been consumed by a device that does not support it."

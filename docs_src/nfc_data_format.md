@@ -83,6 +83,7 @@
       1. This applies to unknown items of `enum` and `enum_array` as well, provided that they are represented as integer values in the range of <0, 65535>.
    1. Keys can be deprecated at any time. Deprecated keys will never be reused.
    1. The keys MAY be arbitrarily ordered within the CBOR map. Implementations SHALL support unsorted (non-canonical) CBOR maps.
+1. `bool` fields are encoded as CBOR simple values `true` (`0xF5`) or `false` (`0xF4`)
 1. `enum` fields are encoded as an integer, according to the enum field mapping
 1. `enum_array` fields are encoded as CBOR arrays of integers, according to the field mapping
 1. `timestamp` fields are encoded as UNIX timestamp integers
